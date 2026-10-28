@@ -1,8 +1,8 @@
 # Hi, I'm Avishi Jain 👋
 
-### Full Stack Developer | AI Engineer | Problem Solver
+### Full Stack Developer | Exploring AI Engineering | Problem Solver
 
-💻 I’m a passionate **Full Stack Web Developer and AI Engineer** who loves exploring emerging technologies, learning new concepts, and building a deeper understanding of how things work.
+💻 I’m a passionate **Full Stack Web Developer** who loves exploring emerging technologies, learning new concepts, and building a deeper understanding of how things work.
 
 ----
 ## 🛠️ Tech Stack & Skills
