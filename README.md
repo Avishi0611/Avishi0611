@@ -8,7 +8,7 @@
 ## 🛠️ Tech Stack & Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,react,nodejs,mysql,aws&perline=11" alt="C, C++, Java, HTML, CSS, JavaScript, React, Node.js, MySQL, AWS" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,react,nodejs,mysql,aws&perline=11" alt="C, C++, Java, HTML, CSS, JavaScript, TypeScript React, Node.js, MySQL, AWS" />
 </p>
 
 **Core Concepts:** Data Structures & Algorithms (DSA)
