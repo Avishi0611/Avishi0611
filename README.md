@@ -19,25 +19,33 @@
 
 <table>
   <tr>
-    <th colspan="2" align="center">Socials</th>
+    <th colspan="3" align="center">Socials</th>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://www.linkedin.com/in/avishi-jain-a8ba77329/?isSelfProfile=true">
+    <td align="center" width="33%">
+      <a href="https://www.linkedin.com/in/avishi-jain-a8ba77329/">
         <img src="https://img.icons8.com/color/96/linkedin.png" width="75" height="75" alt="LinkedIn" />
       </a>
       <br/><br/>
       <strong>LinkedIn: Avishi Jain</strong>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://github.com/Avishi0611">
         <img src="https://img.icons8.com/fluency/96/github.png" width="75" height="75" alt="GitHub" />
       </a>
       <br/><br/>
       <strong>GitHub: Avishi0611</strong>
     </td>
+    <td align="center" width="33%">
+      <a href="https://x.com/Ajain1234k">
+        <img src="https://img.icons8.com/ios-filled/100/000000/twitterx.png" width="75" height="75" alt="X" />
+      </a>
+      <br/><br/>
+      <strong>X: Avishi Jain</strong>
+    </td>
   </tr>
 </table>
+
 ----
 
 ## 📊 GitHub Overview
